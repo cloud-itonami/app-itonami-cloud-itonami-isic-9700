@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-970-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic9700",
+  "ontologySha256": "33c86b3c358be4b2dc91fc4cc6fbea5ee45827d5ca1cc0f05876e0e0a583e23d",
+  "ontologyMetadataSha256": "51d967615eabe98547278cdd1b7f2f8f9a6f6db642cab05d1abeb324888df224",
+  "sdkTreeSha256": "8c5272fe9732ebca06c965fc95d99042d4f1c34131156591afa3563c4dda8fe4",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "b2474b42b1a01fe1b51e828f4c009f05bee58bca037f5646fbb5afdde7fb4164"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "726978bf937c3561d051e636d9f3826b629c50fbf9e635ab921db34a9af8a75a"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "4363a420b3f5f06a47a82422e56b61b66d4a7870788151f39ba860dc84ff53f4"
+    },
+    {
+      "path": "sdk/ontology/actions/conductSafeguardingAssessment.ts",
+      "sha256": "b23961f02f892ebea0b545c7e9d9fb724648b75bb6684e7aa5b2560da9e4dc37"
+    },
+    {
+      "path": "sdk/ontology/actions/dispatchAssignment.ts",
+      "sha256": "ae84645e0d0a4a28389ab3415188d11e3d6c7f9907486c6cf413278e92ea2e95"
+    },
+    {
+      "path": "sdk/ontology/actions/postPayrollEntry.ts",
+      "sha256": "92fdd6361d7108de1c5b196f7e33f6dca4fc1dfab768fba8d491bd0db9167bfd"
+    },
+    {
+      "path": "sdk/ontology/actions/registerHouseholdEmployer.ts",
+      "sha256": "52825b0a5558a13f082f4b7c0072b77f7b3e4cb883668a2d9128a20af6731d88"
+    },
+    {
+      "path": "sdk/ontology/actions/updateJurisdictionProfile.ts",
+      "sha256": "b4e1ea0878450c5fec81c30f804c15d1d9d10e80dd7b6dcd8f90ee2903ddb22f"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "1013f75edd399688f1761056cfc832226da2ae87e861cdb6bd1435964e5939e4"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "293e18b0de8c5af3388c54842c575f10b144719acdac37e01baccb80fd4faf0d"
+    },
+    {
+      "path": "sdk/ontology/objects/Assignment.ts",
+      "sha256": "f9075c7e9a16c1a245fb6bf374875fa352d459281045ac217ff6ccdd029f9667"
+    },
+    {
+      "path": "sdk/ontology/objects/DomesticWorker.ts",
+      "sha256": "a3996ab7dcb0bdf9a7606daee8cf2cbc2be092ba7556e145a8388d2a5a75da5c"
+    },
+    {
+      "path": "sdk/ontology/objects/HouseholdEmployer.ts",
+      "sha256": "8004d71b3c0798c5d10cc159c93e10e86848c4b0254f865fb89c981c06a38eac"
+    },
+    {
+      "path": "sdk/ontology/objects/JurisdictionProfile.ts",
+      "sha256": "e7aeb2da11365874e7207821c083104d3a4d2348f50258caf41f0ee72b036034"
+    },
+    {
+      "path": "sdk/ontology/objects/PayrollEntry.ts",
+      "sha256": "301273fa67fbaaa4669d7fc8ec171f5c9a92a66520b7e2c9339f695500d4162b"
+    },
+    {
+      "path": "sdk/ontology/objects/SafeguardingAssessment.ts",
+      "sha256": "520dcc61c86bc1633a7835d9e04f27d3db1960d9d1ac12c0edef0b981eedc44d"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
