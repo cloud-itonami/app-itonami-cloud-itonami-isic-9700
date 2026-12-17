@@ -1,8 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { Assignment } from './Assignment.js';
-import type { SafeguardingAssessment } from './SafeguardingAssessment.js';
+import type { Isic9700ConceptNode } from './Isic9700ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -16,34 +15,40 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace HouseholdEmployer {
+export namespace Isic9700CrosswalkEdge {
   export type PropertyKeys =
-    | 'activeAssignmentCount'
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'householdName'
-    | 'isVerified'
-    | 'jurisdictionCode'
-    | 'registrationDate'
-    | 'safeguardingTier'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
     | 'validationDigest';
 
   export interface Links {
-    readonly assessments: SafeguardingAssessment.ObjectSet;
-    readonly assignments: Assignment.ObjectSet;
+    readonly sourceConcept: $SingleLinkAccessor<Isic9700ConceptNode>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'ActiveAssignmentCount'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly activeAssignmentCount: $PropType['integer'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'ConceptNodeId'
+     */
+    readonly conceptNodeId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -53,15 +58,15 @@ export namespace HouseholdEmployer {
     /**
      *   property status: active
      *
-     *   display name: 'EgressPermitted'
+     *   display name: 'CrosswalkEdgeId'
      */
-    readonly egressPermitted: $PropType['boolean'] | undefined;
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
+     *   display name: 'EgressPermitted'
      */
-    readonly entityId: $PropType['string'];
+    readonly egressPermitted: $PropType['boolean'] | undefined;
     /**
      *   property status: active
      *
@@ -77,33 +82,33 @@ export namespace HouseholdEmployer {
     /**
      *   property status: active
      *
-     *   display name: 'HouseholdName'
+     *   display name: 'MappingRelation'
      */
-    readonly householdName: $PropType['string'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'IsVerified'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly isVerified: $PropType['boolean'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'JurisdictionCode'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly jurisdictionCode: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'RegistrationDate'
+     *   display name: 'TargetConceptCode'
      */
-    readonly registrationDate: $PropType['timestamp'] | undefined;
+    readonly targetConceptCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'SafeguardingTier'
+     *   display name: 'TargetSchemeCode'
      */
-    readonly safeguardingTier: $PropType['string'] | undefined;
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -119,35 +124,35 @@ export namespace HouseholdEmployer {
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<HouseholdEmployer, HouseholdEmployer.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic9700CrosswalkEdge, Isic9700CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof HouseholdEmployer.Props = keyof HouseholdEmployer.Props,
-  > = $Osdk.Instance<HouseholdEmployer, OPTIONS, K>;
+    K extends keyof Isic9700CrosswalkEdge.Props = keyof Isic9700CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isic9700CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof HouseholdEmployer.Props = keyof HouseholdEmployer.Props,
+    K extends keyof Isic9700CrosswalkEdge.Props = keyof Isic9700CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface HouseholdEmployer extends $ObjectTypeDefinition {
+export interface Isic9700CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'HouseholdEmployer';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isic9700CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: HouseholdEmployer.ObjectSet;
-    props: HouseholdEmployer.Props;
-    linksType: HouseholdEmployer.Links;
-    strictProps: HouseholdEmployer.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'HouseholdEmployer';
-    description: 'A registered household that employs domestic personnel under ISIC 9700, with jurisdiction-specific safeguarding obligations.';
-    displayName: 'Household Employer';
+    objectSet: Isic9700CrosswalkEdge.ObjectSet;
+    props: Isic9700CrosswalkEdge.Props;
+    linksType: Isic9700CrosswalkEdge.Links;
+    strictProps: Isic9700CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isic9700CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISIC-9700 concepts to external registries.';
+    displayName: 'ISIC-9700 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -155,25 +160,30 @@ export interface HouseholdEmployer extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      assessments: $ObjectMetadata.Link<SafeguardingAssessment, true>;
-      assignments: $ObjectMetadata.Link<Assignment, true>;
+      sourceConcept: $ObjectMetadata.Link<Isic9700ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'ActiveAssignmentCount'
+       *   display name: 'CanonicalTargetId'
        */
-      activeAssignmentCount: $PropertyDef<'integer', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'ConceptNodeId'
+       */
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -183,15 +193,15 @@ export interface HouseholdEmployer extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EgressPermitted'
+       *   display name: 'CrosswalkEdgeId'
        */
-      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
+       *   display name: 'EgressPermitted'
        */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -207,33 +217,33 @@ export interface HouseholdEmployer extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'HouseholdName'
+       *   display name: 'MappingRelation'
        */
-      householdName: $PropertyDef<'string', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'IsVerified'
+       *   display name: 'OntologyVerificationState'
        */
-      isVerified: $PropertyDef<'boolean', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'JurisdictionCode'
+       *   display name: 'RepositoryAnchorId'
        */
-      jurisdictionCode: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RegistrationDate'
+       *   display name: 'TargetConceptCode'
        */
-      registrationDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'SafeguardingTier'
+       *   display name: 'TargetSchemeCode'
        */
-      safeguardingTier: $PropertyDef<'string', 'nullable', 'single'>;
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -247,21 +257,21 @@ export interface HouseholdEmployer extends $ObjectTypeDefinition {
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
     };
-    rid: 'ri.HouseholdEmployer';
+    rid: 'ri.Isic9700CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const HouseholdEmployer = {
+export const Isic9700CrosswalkEdge = {
   type: 'object',
-  apiName: 'HouseholdEmployer',
+  apiName: 'Isic9700CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.HouseholdEmployer',
+    rid: 'ri.Isic9700CrosswalkEdge',
   },
-} satisfies HouseholdEmployer & { internalDoNotUseMetadata: { rid: string } } as HouseholdEmployer;
+} satisfies Isic9700CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isic9700CrosswalkEdge;
